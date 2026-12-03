@@ -94,7 +94,7 @@
     "badge": "Pourquoi nous ?",
     "title": "Fait pour les",
     "titleHighlight": "vrais commerces",
-    "subtitle": "On connaît vos galères. On a construit StockFlow pour les résoudre.",
+    "subtitle": "On connaît vos galères. On a construit Lakio pour les résoudre.",
     "items": {
       "offline": {
         "title": "Vendez même sans WiFi",
@@ -218,7 +218,7 @@
     "subtitle": "On a les réponses.",
     "items": {
       "free": {
-        "question": "StockFlow est-il vraiment gratuit ?",
+        "question": "Lakio est-il vraiment gratuit ?",
         "answer": "Oui, l'offre de base est gratuite. Vous pouvez gérer une boutique sans frais. Des options premium seront disponibles pour les besoins avancés."
       },
       "offline": {

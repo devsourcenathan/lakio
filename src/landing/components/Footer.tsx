@@ -49,7 +49,7 @@ export const Footer = () => {
               <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
                 <span className="text-primary-foreground font-bold text-sm">SF</span>
               </div>
-              <span className="font-bold text-xl text-foreground">StockFlow</span>
+              <span className="font-bold text-xl text-foreground">Lakio</span>
             </motion.div>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -117,7 +117,7 @@ export const Footer = () => {
           className="mt-12 pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4"
         >
           <p className="text-sm text-muted-foreground">
-            © {currentYear} StockFlow. {t("footer.copyright")}
+            © {currentYear} Lakio. {t("footer.copyright")}
           </p>
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
             <a href="#" className="hover:text-foreground transition-colors">{t("footer.privacyPolicy")}</a>

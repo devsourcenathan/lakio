@@ -7,7 +7,7 @@ import { Pricing } from "./components/Pricing";
 import { FAQ } from "./components/FAQ";
 import { Footer } from "./components/Footer";
 /**
- * Landing Page - Page principale publique de StockFlow
+ * Landing Page - Page principale publique de Lakio
  * 
  * Structure:
  * - Navbar: Navigation sticky avec liens et CTAs

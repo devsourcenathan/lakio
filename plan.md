@@ -11,7 +11,7 @@ Ajout d'une section FAQ interactive entre les sections Benefits et Footer, utili
 
 | Question | Reponse |
 |----------|---------|
-| StockFlow est-il vraiment gratuit ? | Oui, l'offre de base est gratuite. Vous pouvez gerer une boutique sans frais. Des options premium seront disponibles pour les besoins avances. |
+| Lakio est-il vraiment gratuit ? | Oui, l'offre de base est gratuite. Vous pouvez gerer une boutique sans frais. Des options premium seront disponibles pour les besoins avances. |
 | Comment ca marche sans internet ? | L'app stocke vos donnees localement. Quand vous vendez hors-ligne, tout est enregistre et synchronise automatiquement des que la connexion revient. |
 | Puis-je gerer plusieurs boutiques ? | Absolument. Ajoutez autant de points de vente que necessaire depuis un seul compte. Chaque boutique a son propre stock et ses propres stats. |
 | Mes donnees sont-elles securisees ? | Vos donnees sont chiffrees et sauvegardees dans le cloud. Vous gardez aussi une copie locale sur votre appareil. |
@@ -48,7 +48,7 @@ Structure du composant :
 |     Vous avez des questions ?             |
 |         On a les reponses.                |
 +------------------------------------------+
-|  [v] StockFlow est-il gratuit ?          |
+|  [v] Lakio est-il gratuit ?          |
 |      Oui, l'offre de base...             |
 +------------------------------------------+
 |  [>] Comment ca marche sans internet ?   |

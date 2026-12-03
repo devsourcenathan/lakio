@@ -94,7 +94,7 @@
     "badge": "Why us?",
     "title": "Built for",
     "titleHighlight": "real businesses",
-    "subtitle": "We know your struggles. We built StockFlow to solve them.",
+    "subtitle": "We know your struggles. We built Lakio to solve them.",
     "items": {
       "offline": {
         "title": "Sell even without WiFi",
@@ -218,7 +218,7 @@
     "subtitle": "We've got answers.",
     "items": {
       "free": {
-        "question": "Is StockFlow really free?",
+        "question": "Is Lakio really free?",
         "answer": "Yes, the basic plan is free. You can manage one shop at no cost. Premium options will be available for advanced needs."
       },
       "offline": {
