@@ -1,0 +1,249 @@
+{
+  "nav": {
+    "features": "Features",
+    "roles": "Roles",
+    "benefits": "Benefits",
+    "contact": "Contact",
+    "login": "Log in",
+    "getStarted": "Get Started",
+    "faq": "FAQ",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "badge": "Works offline",
+    "title": "Manage your business",
+    "titleHighlight": "simply",
+    "subtitle": "Stock, sales, subscriptions — all in one app. Even when the WiFi goes down.",
+    "pillars": {
+      "stock": "Stock",
+      "sales": "Sales",
+      "subscriptions": "Subscriptions"
+    },
+    "ctaPrimary": "Start for free",
+    "ctaSecondary": "I have an account",
+    "ctaDisclaimer": "No commitment · No credit card required"
+  },
+  "features": {
+    "badge": "Everything you need",
+    "title": "Tools built for",
+    "titleHighlight": "your reality",
+    "subtitle": "No useless features. Just what you need to run your business daily.",
+    "items": {
+      "auth": {
+        "title": "Roles & Permissions",
+        "description": "Owner, Manager or Staff: each person has their own access level."
+      },
+      "multi-shop": {
+        "title": "Multi-Shop",
+        "description": "Manage multiple locations from a single account."
+      },
+      "stock": {
+        "title": "Stock Management",
+        "description": "Product catalog, traceable movements and threshold alerts."
+      },
+      "sales": {
+        "title": "Sales & Checkout",
+        "description": "Customer cart, multiple payments and automatic receipts."
+      },
+      "subscriptions": {
+        "title": "Subscriptions",
+        "description": "Canal+, Netflix, etc. Manage renewals easily."
+      },
+      "suppliers": {
+        "title": "Suppliers",
+        "description": "Orders, address book and debt tracking."
+      },
+      "offline": {
+        "title": "Offline Mode",
+        "description": "Keep working without internet. Auto sync when back."
+      },
+      "reports": {
+        "title": "Reports & Stats",
+        "description": "Dashboard, revenue, margins and best products."
+      },
+      "cloud": {
+        "title": "Cloud Security",
+        "description": "Data saved online and on your device."
+      }
+    }
+  },
+  "roles": {
+    "badge": "For the whole team",
+    "title": "Everyone gets their",
+    "titleHighlight": "own access",
+    "subtitle": "No need to share everything. Each team member sees what they need.",
+    "items": {
+      "owner": {
+        "title": "Owner",
+        "subtitle": "The boss",
+        "permissions": ["All powers", "Global settings", "See all shops", "Manage users"]
+      },
+      "manager": {
+        "title": "Manager",
+        "subtitle": "Right hand",
+        "permissions": ["Manage stock", "View reports", "Supervise staff", "Limited config access"]
+      },
+      "staff": {
+        "title": "Staff",
+        "subtitle": "At the register",
+        "permissions": ["Make sales", "Manage subscriptions", "Check stock", "No admin access"]
+      }
+    }
+  },
+  "benefits": {
+    "badge": "Why us?",
+    "title": "Built for",
+    "titleHighlight": "real businesses",
+    "subtitle": "We know your struggles. We built StockFlow to solve them.",
+    "items": {
+      "offline": {
+        "title": "Sell even without WiFi",
+        "description": "Network down? No problem, keep collecting payments."
+      },
+      "simple": {
+        "title": "Zero training required",
+        "description": "Intuitive interface. Your staff uses it in 5 minutes."
+      },
+      "multi": {
+        "title": "Add shops in 2 clicks",
+        "description": "Open a new location without the headache."
+      },
+      "mobile": {
+        "title": "Check from your phone",
+        "description": "Track your sales wherever you are."
+      }
+    }
+  },
+  "footer": {
+    "description": "The modern solution for stock, sales and subscription management. Works even offline.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "links": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "integrations": "Integrations",
+      "api": "API",
+      "about": "About",
+      "blog": "Blog",
+      "careers": "Careers",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "legal": "Legal"
+    },
+    "copyright": "All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "pricing": {
+    "badge": "Pricing",
+    "title": "Transparent",
+    "titleHighlight": "pricing",
+    "subtitle": "Start for free, scale as you grow.",
+    "popular": "Most popular",
+    "comparison": {
+      "title": "Full comparison",
+      "feature": "Feature"
+    },
+    "hint": "Questions about pricing? Contact us, we'll respond within 24h.",
+    "featureLabels": {
+      "shops": "Shops",
+      "users": "Users",
+      "products": "Products",
+      "offline": "Offline mode",
+      "reports": "Reports",
+      "support": "Support",
+      "api": "API access",
+      "custom": "Customization"
+    },
+    "plans": {
+      "free": {
+        "name": "Free",
+        "description": "To get started",
+        "price": "$0",
+        "period": "/month",
+        "cta": "Start for free",
+        "features": {
+          "shops": "1",
+          "users": "2",
+          "products": "100",
+          "offline": "true",
+          "reports": "Basic",
+          "support": "Email",
+          "api": "false",
+          "custom": "false"
+        }
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "For active businesses",
+        "price": "$19",
+        "period": "/month",
+        "cta": "Try Pro",
+        "features": {
+          "shops": "5",
+          "users": "10",
+          "products": "Unlimited",
+          "offline": "true",
+          "reports": "Advanced",
+          "support": "Priority",
+          "api": "true",
+          "custom": "false"
+        }
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "description": "For large organizations",
+        "price": "Custom",
+        "period": "",
+        "cta": "Contact us",
+        "features": {
+          "shops": "Unlimited",
+          "users": "Unlimited",
+          "products": "Unlimited",
+          "offline": "true",
+          "reports": "Custom",
+          "support": "Dedicated",
+          "api": "true",
+          "custom": "true"
+        }
+      }
+    }
+  },
+  "faq": {
+    "badge": "Frequently Asked Questions",
+    "title": "Got",
+    "titleHighlight": "questions?",
+    "subtitle": "We've got answers.",
+    "items": {
+      "free": {
+        "question": "Is StockFlow really free?",
+        "answer": "Yes, the basic plan is free. You can manage one shop at no cost. Premium options will be available for advanced needs."
+      },
+      "offline": {
+        "question": "How does it work without internet?",
+        "answer": "The app stores your data locally. When you sell offline, everything is recorded and syncs automatically once you're back online."
+      },
+      "multiShop": {
+        "question": "Can I manage multiple shops?",
+        "answer": "Absolutely. Add as many locations as you need from a single account. Each shop has its own stock and stats."
+      },
+      "security": {
+        "question": "Is my data secure?",
+        "answer": "Your data is encrypted and backed up in the cloud. You also keep a local copy on your device."
+      },
+      "training": {
+        "question": "Do I need to train my team?",
+        "answer": "No, the interface is intuitive. Most users are up and running in under 5 minutes."
+      },
+      "support": {
+        "question": "How do I contact support?",
+        "answer": "Send us a message via the contact form or by email. Our team responds within 24 hours."
+      }
+    }
+  }, 
+  "common": {
+    "learnMore": "Learn more"
+  }
+}

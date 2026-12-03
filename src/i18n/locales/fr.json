@@ -1,0 +1,249 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "roles": "Rôles",
+    "benefits": "Avantages",
+    "contact": "Contact",
+    "login": "Se connecter",
+        "faq": "FAQ",
+    "pricing": "Tarifs",
+    "getStarted": "Commencer"
+  },
+  "hero": {
+    "badge": "Fonctionne sans internet",
+    "title": "Gérez votre commerce",
+    "titleHighlight": "simplement",
+    "subtitle": "Stock, ventes, abonnements — tout dans une seule app. Même quand le WiFi lâche.",
+    "pillars": {
+      "stock": "Stock",
+      "sales": "Ventes",
+      "subscriptions": "Abonnements"
+    },
+    "ctaPrimary": "Commencer gratuitement",
+    "ctaSecondary": "J'ai déjà un compte",
+    "ctaDisclaimer": "Sans engagement · Aucune carte requise"
+  },
+  "features": {
+    "badge": "Tout ce qu'il vous faut",
+    "title": "Des outils pensés pour",
+    "titleHighlight": "votre réalité",
+    "subtitle": "Pas de fonctions inutiles. Juste ce dont vous avez besoin pour gérer votre business au quotidien.",
+    "items": {
+      "auth": {
+        "title": "Rôles & Permissions",
+        "description": "Propriétaire, Gérant ou Vendeur : chaque personne a ses propres accès."
+      },
+      "multi-shop": {
+        "title": "Multi-Boutiques",
+        "description": "Gérez plusieurs points de vente depuis un seul compte."
+      },
+      "stock": {
+        "title": "Gestion de Stock",
+        "description": "Catalogue produits, mouvements traçables et alertes de seuil."
+      },
+      "sales": {
+        "title": "Ventes & Caisse",
+        "description": "Panier client, paiements multiples et reçus automatiques."
+      },
+      "subscriptions": {
+        "title": "Abonnements",
+        "description": "Canal+, Netflix, etc. Gérez les renouvellements facilement."
+      },
+      "suppliers": {
+        "title": "Fournisseurs",
+        "description": "Commandes, carnet d'adresses et suivi des dettes."
+      },
+      "offline": {
+        "title": "Mode Hors-ligne",
+        "description": "Continuez à travailler sans internet. Sync auto au retour."
+      },
+      "reports": {
+        "title": "Rapports & Stats",
+        "description": "Tableau de bord, CA, marges et meilleurs produits."
+      },
+      "cloud": {
+        "title": "Sécurité Cloud",
+        "description": "Données sauvegardées en ligne et sur votre appareil."
+      }
+    }
+  },
+  "roles": {
+    "badge": "Pour toute l'équipe",
+    "title": "Chacun son",
+    "titleHighlight": "accès",
+    "subtitle": "Pas besoin de tout partager. Chaque membre de l'équipe voit ce dont il a besoin.",
+    "items": {
+      "owner": {
+        "title": "Propriétaire",
+        "subtitle": "Le boss",
+        "permissions": ["Tous les pouvoirs", "Configuration globale", "Voir toutes les boutiques", "Gérer les utilisateurs"]
+      },
+      "manager": {
+        "title": "Gérant",
+        "subtitle": "Bras droit",
+        "permissions": ["Gérer les stocks", "Voir les rapports", "Superviser les vendeurs", "Accès limité config"]
+      },
+      "staff": {
+        "title": "Vendeur",
+        "subtitle": "En caisse",
+        "permissions": ["Effectuer des ventes", "Gérer les abonnements", "Consulter le stock", "Pas d'accès admin"]
+      }
+    }
+  },
+  "benefits": {
+    "badge": "Pourquoi nous ?",
+    "title": "Fait pour les",
+    "titleHighlight": "vrais commerces",
+    "subtitle": "On connaît vos galères. On a construit StockFlow pour les résoudre.",
+    "items": {
+      "offline": {
+        "title": "Vendez même sans WiFi",
+        "description": "Le réseau plante ? Pas grave, continuez à encaisser."
+      },
+      "simple": {
+        "title": "Zéro formation requise",
+        "description": "Interface intuitive. Vos vendeurs l'utilisent en 5 minutes."
+      },
+      "multi": {
+        "title": "Ajoutez des boutiques en 2 clics",
+        "description": "Ouvrez un nouveau point de vente sans prise de tête."
+      },
+      "mobile": {
+        "title": "Consultez depuis votre téléphone",
+        "description": "Suivez vos ventes où que vous soyez."
+      }
+    }
+  },
+  "footer": {
+    "description": "La solution moderne pour la gestion de stock, ventes et abonnements. Fonctionne même hors-ligne.",
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "links": {
+      "features": "Fonctionnalités",
+      "pricing": "Tarifs",
+      "integrations": "Intégrations",
+      "api": "API",
+      "about": "À propos",
+      "blog": "Blog",
+      "careers": "Carrières",
+      "contact": "Contact",
+      "privacy": "Confidentialité",
+      "terms": "CGU",
+      "legal": "Mentions légales"
+    },
+    "copyright": "Tous droits réservés.",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfService": "Conditions d'utilisation"
+  },
+  "pricing": {
+    "badge": "Tarifs",
+    "title": "Des prix",
+    "titleHighlight": "transparents",
+    "subtitle": "Commencez gratuitement, évoluez selon vos besoins.",
+    "popular": "Le plus populaire",
+    "comparison": {
+      "title": "Comparatif détaillé",
+      "feature": "Fonctionnalité"
+    },
+    "hint": "Des questions sur les tarifs ? Contactez-nous, on vous répond sous 24h.",
+    "featureLabels": {
+      "shops": "Boutiques",
+      "users": "Utilisateurs",
+      "products": "Produits",
+      "offline": "Mode hors-ligne",
+      "reports": "Rapports",
+      "support": "Support",
+      "api": "Accès API",
+      "custom": "Personnalisation"
+    },
+    "plans": {
+      "free": {
+        "name": "Gratuit",
+        "description": "Pour démarrer",
+        "price": "0 €",
+        "period": "/mois",
+        "cta": "Commencer gratuitement",
+        "features": {
+          "shops": "1",
+          "users": "2",
+          "products": "100",
+          "offline": "true",
+          "reports": "Basiques",
+          "support": "Email",
+          "api": "false",
+          "custom": "false"
+        }
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "Pour les commerces actifs",
+        "price": "19 €",
+        "period": "/mois",
+        "cta": "Essayer Pro",
+        "features": {
+          "shops": "5",
+          "users": "10",
+          "products": "Illimités",
+          "offline": "true",
+          "reports": "Avancés",
+          "support": "Prioritaire",
+          "api": "true",
+          "custom": "false"
+        }
+      },
+      "enterprise": {
+        "name": "Entreprise",
+        "description": "Pour les grandes structures",
+        "price": "Sur devis",
+        "period": "",
+        "cta": "Nous contacter",
+        "features": {
+          "shops": "Illimitées",
+          "users": "Illimités",
+          "products": "Illimités",
+          "offline": "true",
+          "reports": "Sur mesure",
+          "support": "Dédié",
+          "api": "true",
+          "custom": "true"
+        }
+      }
+    }
+  },
+  "faq": {
+    "badge": "Questions fréquentes",
+    "title": "Vous avez des",
+    "titleHighlight": "questions ?",
+    "subtitle": "On a les réponses.",
+    "items": {
+      "free": {
+        "question": "StockFlow est-il vraiment gratuit ?",
+        "answer": "Oui, l'offre de base est gratuite. Vous pouvez gérer une boutique sans frais. Des options premium seront disponibles pour les besoins avancés."
+      },
+      "offline": {
+        "question": "Comment ça marche sans internet ?",
+        "answer": "L'app stocke vos données localement. Quand vous vendez hors-ligne, tout est enregistré et synchronisé automatiquement dès que la connexion revient."
+      },
+      "multiShop": {
+        "question": "Puis-je gérer plusieurs boutiques ?",
+        "answer": "Absolument. Ajoutez autant de points de vente que nécessaire depuis un seul compte. Chaque boutique a son propre stock et ses propres stats."
+      },
+      "security": {
+        "question": "Mes données sont-elles sécurisées ?",
+        "answer": "Vos données sont chiffrées et sauvegardées dans le cloud. Vous gardez aussi une copie locale sur votre appareil."
+      },
+      "training": {
+        "question": "Faut-il former mon équipe ?",
+        "answer": "Non, l'interface est intuitive. La plupart des utilisateurs sont autonomes en moins de 5 minutes."
+      },
+      "support": {
+        "question": "Comment contacter le support ?",
+        "answer": "Envoyez-nous un message via le formulaire de contact ou par email. Notre équipe répond sous 24h."
+      }
+    }
+  },
+  "common": {
+    "learnMore": "En savoir plus"
+  }
+}
